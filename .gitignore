@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Datos originales y procesados
+data/raw/*
+data/processed/*
+
+# Bases de datos
+databases/faiss/*
+databases/chroma/*
+databases/relational/*
+
+# Claves API y credenciales
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Mantener la estructura de carpetas
+!.gitkeep
